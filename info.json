@@ -1,0 +1,12 @@
+{
+  "name": "Endfield Titles",
+  "description": "Shows an Endfield-style big white title card during story cutscenes: the mission name when a mission starts, and the boss's own name when a boss walks in.",
+  "version": "0.1.0",
+  "author": "CiJhuiDi",
+  "localization": {
+    "zh-cn": {
+      "name": "终末地大字",
+      "description": "在暗潮的过场动画上盖一行终末地式的白色大字：任务开场报任务名，首领登场报首领自己的名字。"
+    }
+  }
+}
